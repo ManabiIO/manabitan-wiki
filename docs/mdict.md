@@ -5,15 +5,26 @@ description: Import MDX definitions and MDD resources into Manabitan, check the 
 
 # Importing MDict dictionaries
 
-**Select the `.mdx` file and all its matching `.mdd` files together.** Manabitan starts importing as soon as you choose local files. You cannot attach resources afterward.
+**Choose the `.mdx` file and all matching `.mdd` files together.** Local import starts immediately. You cannot attach resources later.
 
-MDict support is experimental. Keep your originals. Manabitan converts a copy in the extension without uploading your local files to a conversion service.
+[Choose files](#choose-the-right-files) · [Import from a URL](#import-from-a-url) · [Troubleshooting](#troubleshooting)
+
+## Import local files
+
+1. Open **Settings → Dictionaries → Configure installed and enabled dictionaries…** and click **Import**.
+2. Drop the complete set into the dialog, or click the drop area and select all the files at once. A text-only dictionary may have just an `.mdx` file.
+3. Keep Settings open until the dictionary appears in the installed list. Conversion can reach 100% before installation finishes.
+4. Enable the dictionary in your active profile and [check a lookup](#check-the-result).
+
+MDict support is experimental. Keep the originals. Manabitan converts a copy locally without uploading your files. For offline help, open **MDict import guide and troubleshooting** in the import dialog.
 
 ## Choose the right files
 
-The `.mdx` file contains definitions. A text-only dictionary may have just this file. If the publisher includes `.mdd` files, select them too. They can contain images, stylesheets, and other resources.
+The `.mdx` file contains definitions. Matching `.mdd` files can supply images and stylesheets. **Manabitan skips MDD audio recordings.** You can set up [pronunciation audio](advanced.md#audio) separately.
 
-This example has three resource files. Select all four files together.
+If a ZIP contains an MDX file, extract it and any matching MDD files first. A [Yomitan-format dictionary ZIP](dictionaries.md#importing-packages) is ready to import as downloaded.
+
+Keep the publisher's filenames and select files from the same folder. For this example, choose all four files in any order.
 
 ```text
 Book.2024.mdx
@@ -22,46 +33,42 @@ Book.2024.1.mdd
 Book.2024.2.mdd
 ```
 
-Keep the original filenames. Here, `2024` is part of the dictionary name, and `.1` and `.2` identify additional resource volumes. If you downloaded a ZIP containing these files, extract it first. Keep a [Yomitan-format dictionary ZIP](dictionaries.md#importing-packages) zipped.
-
-## Import local files
-
-1. Open **Settings → Dictionaries → Configure installed and enabled dictionaries… → Import**.
-2. Drop the complete set onto **Drag and drop dictionaries to import**, or click there and choose all the files in one selection.
-3. Keep Settings open until installation finishes. Conversion can reach 100% while installation is still in progress.
-4. Check that the dictionary appears in the installed list and is enabled for your active profile.
-
-For offline help, click **MDict import guide and troubleshooting** in the import dialog.
+Here, `2024` belongs to the dictionary name. The last two files are extra resource volumes.
 
 ## Import from a URL
 
-1. Turn on **Advanced** in Settings and open the same **Import** dialog.
-2. Under **Import from URLs**, paste a direct link to the `.mdx` file or a directory page that links to one `.mdx` file and its matching `.mdd` files.
-3. Click **Add URLs**. Review **Pending URL imports**, then click **Import** to start.
+1. Turn on **Advanced** in Settings. Open **Dictionaries → Configure installed and enabled dictionaries… → Import**.
+2. Under **Import from URLs**, paste a direct MDX link or a directory page listing one MDX and its matching MDD files. Use one URL per line. Omit individual MDD links.
+3. Click **Add URLs** to download the files. Under **Pending URL imports**, check each filename and resource count. The example above should show **MDX dictionary with 3 matching MDD files**. **MDX dictionary** alone means no resource files were found.
+4. If every set is complete, click **Import** to install all pending dictionaries. Then [check the result](#check-the-result).
 
-URL imports make network requests. Manabitan looks for matching resource links on the same site and in the same directory. A direct MDX link can work even when Manabitan cannot find the resources. If the page lists several dictionaries or hosts resources elsewhere, download the complete set and [import the files locally](#import-local-files).
+**Expected more MDD files?** A direct MDX link can work even if the server hides the directory listing. Manabitan only finds resource links in the same directory on the same site. Once downloads finish and no imports are running, reload Settings to clear the entire pending list. Then [import the complete set locally](#import-local-files).
 
 ## Check the result
 
-Open **Search** and look up a word you know the dictionary contains. Check the dictionary name on the result. Try an alternate spelling that redirects to another entry and an entry with an image or table, if available. Repeat the lookup in a fresh Search page.
-
-**Dictionary audio is disabled during import**, even when an MDD contains recordings. You can still configure [pronunciation audio](advanced.md#audio) separately. Layout and styling may differ from the original. Scripts and interactive widgets do not carry over.
+Open **Search** from the Manabitan toolbar menu. Look up a word from the original dictionary and check the dictionary name beside the definition. If available, try an alternate spelling and an entry with an image or table. Repeat the lookup in a fresh Search page.
 
 ## Troubleshooting
 
 ### Images or styles are missing
 
-Check the original download for extra MDD volumes or separate files. Manabitan cannot import an MDD by itself. If you left out a volume, first [back up your setup](dictionaries.md#backups-and-settings) and confirm you have the complete set. Remove only the affected dictionary, then import the MDX and all its MDD files together. Avoid **Delete All**, which removes other dictionaries too.
+Check the original download for extra MDD volumes. If you already included them all, check the [conversion notes](#conversion-notes-appear). Some dictionaries rely on separate files, scripts, or interactive widgets that Manabitan cannot import. Layout and styling may differ.
+
+If you left out a volume, you need to import the complete set again.
+
+1. Confirm you have all the source files and [back up your setup](dictionaries.md#backups-and-settings).
+2. In the installed list, open the **⋮** menu beside the affected dictionary and choose **Delete**. Check the dictionary name and affected profiles before confirming. **Delete All** removes other dictionaries too.
+3. [Import the complete set](#import-local-files) and check the dictionary in each profile that used it.
 
 ### The importer cannot match the files
 
-Select one dictionary at a time, remove duplicates from your selection, and keep the publisher's filenames. If two dictionaries have similar names, keep their files in separate folders.
+Choose one dictionary at a time and remove duplicate selections. An MDD needs a matching MDX in the same selection. Exact names take priority. For example, if you select both `Book.mdx` and `Book.1.mdx`, Manabitan pairs `Book.1.mdd` with `Book.1.mdx`.
 
 ### Conversion notes appear
 
-Save the notes before starting another import. Check installation status separately.
+Save the notes before the next import clears them. Check the installed list separately to confirm installation.
 
-| Message | What to check |
+| Conversion note | What to check |
 | --- | --- |
 | Skipped definitions | Some entries could not be converted. Try a fresh copy of the dictionary. |
 | Unresolved aliases | Search for the target headword directly. Its definition may still be available. |

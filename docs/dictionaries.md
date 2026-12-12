@@ -21,7 +21,7 @@ Coverage varies by dictionary and translation language. An English glossary is n
 
 Open **Configure installed and enabled dictionaries…**, then **Import**. Keep a Yomitan-format dictionary as its ZIP package. Enable the imported dictionary in the active profile and adjust its order. Dictionaries may be installed once but enabled differently across profiles.
 
-For [MDict dictionaries](mdict.md), select the `.mdx` file and all matching `.mdd` resource files together. Import starts immediately. You cannot add resources later, and the current importer leaves out dictionary audio.
+For [MDict dictionaries](mdict.md), select the `.mdx` file and all matching `.mdd` resources together. Local imports start immediately. For [URL imports](mdict.md#import-from-a-url), check the resource count before clicking **Import**. The current importer skips MDD audio recordings.
 
 EPWING is a conversion workflow: use [Yomitan Import](https://github.com/yomidevs/yomitan-import) to make a compatible package, then import that package. It is not a claim that Manabitan directly imports arbitrary EPWING files. Obtain proprietary dictionaries legitimately.
 
