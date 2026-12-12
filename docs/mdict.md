@@ -20,7 +20,7 @@ MDict support is experimental. Keep the originals. Manabitan converts a copy loc
 
 ## Choose the right files
 
-The `.mdx` file contains definitions. Matching `.mdd` files can supply images and stylesheets. **Manabitan skips MDD audio recordings.** You can set up [pronunciation audio](advanced.md#audio) separately.
+The `.mdx` file contains definitions. Matching `.mdd` files can supply images, stylesheets, and [linked media](#media-links-and-playback).
 
 If a ZIP contains an MDX file, extract it and any matching MDD files first. A [Yomitan-format dictionary ZIP](dictionaries.md#importing-packages) is ready to import as downloaded.
 
@@ -52,6 +52,12 @@ If your version has no **Remove** button, wait until all downloads and imports f
 
 Open **Search** from the Manabitan toolbar menu. Look up a word from the original dictionary and check the dictionary name beside the definition. If available, try an alternate spelling and an entry with an image or table. Repeat the lookup in a fresh Search page.
 
+### Media links and playback
+
+A definition can link directly to a file in the MDD, such as a WAV recording. Click the link to open the file in a new tab. Playback depends on the file format and your browser.
+
+The Settings importer disables MDict `sound://` links and embedded `<audio>` players. Their labels may still appear in the definition. To use the pronunciation button, [configure an audio source](advanced.md#audio) separately.
+
 ## Troubleshooting
 
 ### Images or styles are missing
@@ -80,6 +86,8 @@ Save the notes before the next import clears them. Check the installed list sepa
 | Failed resource reads | Check that the resource files are complete and belong to this edition. |
 
 ### Import fails or times out
+
+If Settings reports that it could not read a dropped file, select the complete set again with the file picker. Include the MDX and every matching MDD, even if the message named only one file.
 
 For truncated data or an integrity error, download a fresh copy of the complete set. For a timeout, try one dictionary at a time. Some compression and encryption formats are unsupported. A compatible converter that produces a Yomitan-format ZIP may help.
 
