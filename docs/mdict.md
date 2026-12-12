@@ -42,7 +42,11 @@ Here, `2024` belongs to the dictionary name. The last two files are extra resour
 3. Click **Add URLs** to download the files. Under **Pending URL imports**, check each filename and resource count. The example above should show **MDX dictionary with 3 matching MDD files**. **MDX dictionary** alone means no resource files were found.
 4. If every set is complete, click **Import** to install all pending dictionaries. Then [check the result](#check-the-result).
 
-**Expected more MDD files?** A direct MDX link can work even if the server hides the directory listing. Manabitan only finds resource links in the same directory on the same site. Once downloads finish and no imports are running, reload Settings to clear the entire pending list. Then [import the complete set locally](#import-local-files).
+**Expected more MDD files?** A direct MDX link can work even if the server hides the directory listing. Manabitan only finds resource links in the same directory on the same site. In **Pending URL imports**, click **Remove** beside the incomplete set. This leaves the other downloads ready to install. Then [import the complete set locally](#import-local-files).
+
+If your version has no **Remove** button, wait until all downloads and imports finish. Reloading Settings clears **all** pending downloads. You will need to add any other URLs again.
+
+**Only some URLs downloaded?** Check the pending list before retrying. If the failed links remain in the text box, correct them and click **Add URLs** again. For an MDD error, use the matching MDX link or the directory page.
 
 ## Check the result
 
