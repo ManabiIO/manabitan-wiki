@@ -14,6 +14,7 @@ nav:
       - Moving from Yomichan: yomichan-migration.md
   - Using Manabitan:
       - Dictionaries: dictionaries.md
+      - MDict (MDX and MDD): mdict.md
       - Anki: anki.md
       - Advanced features: advanced.md
       - Tools and resources: tools-resources.md

@@ -36,6 +36,8 @@ Disable another dictionary extension's scanning while testing. Browser settings 
 
 ### A dictionary import or update fails
 
+For MDX or MDD files, see [MDict troubleshooting](mdict.md#troubleshooting) for file matching, conversion warnings, and missing images.
+
 Record the exact error and check available disk space. Dictionary storage in Manabitan uses a different implementation from upstream Yomitan, including SQLite and origin-private file storage where supported. The old IndexedDB-only explanation and generic cookie/history fixes are not a reliable diagnosis for every Manabitan error.
 
 Try one small known-compatible dictionary in a separate browser profile. Check whether the package downloaded completely and whether it is a dictionary package rather than a settings or database backup. Keep the original packages, settings export, and working installation.
