@@ -43,7 +43,7 @@ Choose your language, then open **Get recommended dictionaries…**. Start with 
 
 To import a downloaded dictionary, open **Dictionaries → Configure installed and enabled dictionaries…**, then use **Import**. Wait for the new dictionary to finish, enable it in the profile you are using, and try a lookup. A frequency or pitch-accent dictionary adds information but does not replace a definition dictionary.
 
-See [Dictionaries](dictionaries.md) for MDX packages, automatic updates, profiles, and backups.
+If you have an `.mdx` file, follow the [MDict import guide](mdict.md) to include images and styles. See [Dictionaries](dictionaries.md) for automatic updates, profiles, and backups.
 
 ## Basic usage
 

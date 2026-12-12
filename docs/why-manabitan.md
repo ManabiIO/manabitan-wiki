@@ -33,7 +33,7 @@ See [Dictionaries](dictionaries.md#automatic-updates).
 
 ## Better dictionary management
 
-Manabitan adds quality-of-life improvements around the same dictionary ecosystem: install recommended dictionaries together, import MDX dictionaries and supported companion MDD resources, edit supported metadata after import, and update dictionaries individually or in bulk.
+Manabitan adds quality-of-life improvements around the same dictionary ecosystem: install recommended dictionaries together, import [MDict dictionaries and their resources](mdict.md), edit supported metadata after import, and update dictionaries individually or in bulk.
 
 The project still supports Yomitan-format dictionaries and familiar per-profile dictionary configuration. Third-party dictionary projects keep their existing names and licenses; Manabitan compatibility does not make them Manabitan-owned projects.
 
