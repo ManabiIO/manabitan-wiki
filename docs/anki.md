@@ -94,6 +94,16 @@ Start with one test entry. Use the expression, reading, or kanji add control cor
 
 Check the duplicate settings deliberately. Depending on the configuration, a matching note can show a browse/book control, disable adding, or allow another note. The deck scope, note type, and identifying field matter; “same reading” is not always “same word.”
 
+### Why is Add disabled for just one word?
+
+Check the first field in **Configure Anki card format…**. Suppose the field is named `Reading` and contains only `{reading}`. You saved 紙 (paper) and now want to add 神 (god). Both are read かみ here. Searching for 神 can miss the note that’s causing the conflict.
+
+In desktop Anki, open **Browse** and search for `Reading:かみ`. Use your actual field name and the whole value Manabitan would send. If the name contains a space, quote the [entire field search](https://docs.ankiweb.net/manual/searching), as in `"Term Reading:かみ"`.
+
+Check the result’s note type, deck and first field against your duplicate settings. If you find 紙, keep it. A match can explain the disabled button, but the two words deserve separate notes. For future cards, consider a first field that holds the spelling (`{expression}`). If your first field already holds the spelling, search that field for 神 instead.
+
+### What if every word is affected?
+
 If controls are absent, confirm integration is enabled. If they are disabled or fail, check that Anki and AnkiConnect are running, the endpoint is correct, and a valid deck/note type/field mapping is selected. Do not expose AnkiConnect to the public internet to solve a local connection problem.
 
 ## Anki note generation
