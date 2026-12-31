@@ -87,7 +87,9 @@ Save the notes before the next import clears them. Check the installed list sepa
 
 ### Import fails or times out
 
-If Settings reports that it could not read a dropped file, select the complete set again with the file picker. Include the MDX and every matching MDD, even if the message named only one file.
+**One dictionary failed to convert.** Manabitan can still install other dictionaries in the same batch. Wait for the import to finish, then check the installed list and [try a lookup](#check-the-result). Retry only the missing dictionaries, each with its matching MDD files.
+
+**Settings could not read a dropped file.** A file read error stops the entire drop before import begins. Use the file picker to retry each dictionary from the drop. Select its MDX and all matching MDD files together, even if the error named only one file.
 
 For truncated data or an integrity error, download a fresh copy of the complete set. For a timeout, try one dictionary at a time. Some compression and encryption formats are unsupported. A compatible converter that produces a Yomitan-format ZIP may help.
 
